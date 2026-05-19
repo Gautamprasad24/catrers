@@ -1,0 +1,211 @@
+[
+  {
+    "id": "cat-acdf0a4d",
+    "name": "hellow",
+    "location": "dharavi",
+    "pricePerPlate": 200,
+    "cuisines": [
+      "idli",
+      "sambhar",
+      "dosa"
+    ],
+    "rating": 2,
+    "createdAt": "2026-05-19T15:44:24.537Z"
+  },
+  {
+    "id": "cat-d4881153",
+    "name": "hello",
+    "location": "dahanu",
+    "pricePerPlate": 200,
+    "cuisines": [
+      "chai",
+      "idli",
+      "sambhar",
+      "dosa"
+    ],
+    "rating": 2,
+    "createdAt": "2026-05-19T12:24:30.072Z"
+  },
+  {
+    "id": "cat-0aa6a0a6",
+    "name": "aaa",
+    "location": "aaa",
+    "pricePerPlate": 800,
+    "cuisines": [
+      "aaa",
+      "bb",
+      "cc",
+      "dd"
+    ],
+    "rating": 0,
+    "createdAt": "2026-05-19T11:54:02.197Z"
+  },
+  {
+    "id": "cat-74ead919",
+    "name": "hello Caters",
+    "location": "mumbai",
+    "pricePerPlate": 299,
+    "cuisines": [
+      "thali",
+      "fish fry",
+      "anda curry"
+    ],
+    "rating": 2,
+    "createdAt": "2026-05-19T11:53:28.953Z"
+  },
+  {
+    "id": "cat-15b33097",
+    "name": "Gautam Caterers",
+    "location": "Mumbai",
+    "pricePerPlate": 500,
+    "cuisines": [
+      "Thali"
+    ],
+    "rating": 4,
+    "createdAt": "2026-05-19T11:51:42.572Z"
+  },
+  {
+    "id": "cat-001",
+    "name": "Spice Garden Catering",
+    "location": "Mumbai, Maharashtra",
+    "pricePerPlate": 650,
+    "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "Tandoori"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "cat-002",
+    "name": "Royal Feast",
+    "location": "Delhi, NCR",
+    "pricePerPlate": 850,
+    "cuisines": [
+      "Continental",
+      "Indian",
+      "Chinese"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "cat-003",
+    "name": "South Bite Catering",
+    "location": "Bangalore, Karnataka",
+    "pricePerPlate": 500,
+    "cuisines": [
+      "South Indian",
+      "Chettinad",
+      "Kerala"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "cat-004",
+    "name": "The Grand Table",
+    "location": "Chennai, Tamil Nadu",
+    "pricePerPlate": 1200,
+    "cuisines": [
+      "Continental",
+      "Mediterranean",
+      "Italian"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "cat-005",
+    "name": "Nawabi Dawat",
+    "location": "Lucknow, Uttar Pradesh",
+    "pricePerPlate": 750,
+    "cuisines": [
+      "Awadhi",
+      "Mughlai",
+      "Biryani"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "cat-006",
+    "name": "Coastal Kitchen",
+    "location": "Goa",
+    "pricePerPlate": 900,
+    "cuisines": [
+      "Goan",
+      "Seafood",
+      "Continental"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": "cat-007",
+    "name": "Punjabi Zaika",
+    "location": "Chandigarh, Punjab",
+    "pricePerPlate": 600,
+    "cuisines": [
+      "Punjabi",
+      "North Indian",
+      "Tandoori"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": "cat-008",
+    "name": "Rajwada Caterers",
+    "location": "Jaipur, Rajasthan",
+    "pricePerPlate": 700,
+    "cuisines": [
+      "Rajasthani",
+      "Marwari",
+      "North Indian"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "cat-009",
+    "name": "Hyderabadi Dum",
+    "location": "Hyderabad, Telangana",
+    "pricePerPlate": 800,
+    "cuisines": [
+      "Hyderabadi",
+      "Biryani",
+      "Mughlai"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "cat-010",
+    "name": "Gujarati Thali House",
+    "location": "Ahmedabad, Gujarat",
+    "pricePerPlate": 450,
+    "cuisines": [
+      "Gujarati",
+      "Jain",
+      "Vegetarian"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "cat-011",
+    "name": "Bengal Bites",
+    "location": "Kolkata, West Bengal",
+    "pricePerPlate": 550,
+    "cuisines": [
+      "Bengali",
+      "Fish Curry",
+      "Sweets"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "cat-012",
+    "name": "Fusion Fiesta",
+    "location": "Pune, Maharashtra",
+    "pricePerPlate": 1100,
+    "cuisines": [
+      "Fusion",
+      "Continental",
+      "Asian"
+    ],
+    "rating": 4.2
+  }
+]
